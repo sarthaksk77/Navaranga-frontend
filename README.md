@@ -109,5 +109,5 @@
 
 <!-- Footer -->
 <div align="center" style="margin-top:30px;">
-  <p>Made with ❤️ by <strong>Sarthak Jain/strong></p>
+  <p>Made with ❤️ by <strong>Sarthak Jain</strong></p>
 </div>
